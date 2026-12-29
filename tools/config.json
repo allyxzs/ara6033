@@ -1,0 +1,33 @@
+{
+ "n": 6033,
+ "name": "Local Commerce Chronicler",
+ "function": "Diary of neighborhood shopping",
+ "palette": "#ffadad",
+ "layout": "field",
+ "port": 60330,
+ "defaults": [
+  76.0,
+  19.0,
+  3.0,
+  7.0
+ ],
+ "result": [
+  57.0,
+  8.14,
+  40.0,
+  25.0
+ ],
+ "inputs": [
+  "City events to record (local shops and services)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M26 96 V50 h68 v46 M26 50 l6-24 h56 l6 24 M44 96 V70 h32 v26\" fill=\"none\" stroke=\"#ffadad\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
