@@ -1,0 +1,10 @@
+name: ara6033
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Local Commerce Chronicler — Diary of neighborhood shopping (ARA 6033, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6033:
+    main: src/main.cr
